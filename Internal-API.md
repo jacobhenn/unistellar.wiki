@@ -6,7 +6,7 @@ A general convention is that when a route includes an ID fragment `<id>`, and a 
 
 ## User information: `/api/user/<id>`
 
-The following routes all take a ULID in the place of `<id>`.
+The following routes all take a [ULID](https://github.com/jacobhenn/unistellar/wiki/ULIDs) in the place of `<id>`.
 
 ### GET `/api/user/<id>`
 
