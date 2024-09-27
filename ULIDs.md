@@ -1,0 +1,1 @@
+Unistellar uses [ULID](https://github.com/ulid/spec)s as our UIDs for every kind of record that needs to be identified in an API call. These are encoded as 26-character base32 strings that look like `01ARZ3NDEKTSV4RRFFQ69G5FAV`.
