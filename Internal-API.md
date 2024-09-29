@@ -98,6 +98,21 @@ List of activity reported by the given user, sorted in decreasing order of recen
 ]
 ```
 
+### GET `/api/user/<id>/assignment_statuses`
+
+Lists of IDs of assignments planned, in progress, and completed by the user with the given ID.
+
+Example: `GET /api/user/01J8Y4FVJ4TZECP7YWMVK85BDC/assignment_statuses`:
+```json
+{
+  "assignments_planning": [],
+  "assignments_in_progress": [],
+  "assignments_completed": [
+    "01J8Y4FVJ4X6KZ8MDQZ7Y74KJM"
+  ]
+}
+```
+
 ## user search: GET `/api/user/search/<search>`
 
 List of IDs and names of users whose usernames or real names match the given search, sorted in increasing order of fuzzy distance with the search string.
@@ -153,6 +168,23 @@ Example: `GET /api/major/search/cs`
   {
     "id": "01J8ENR1WM62NQ6X2R00FFXH94",
     "name": "Mathematics"
+  }
+]
+```
+
+# `/api/assignment`
+
+## GET `/api/assignment/search/<search>`
+
+Fuzzy search through assignments by name *(TODO: take URL params on this to allow filtering by course etc.)*
+
+Example: `/api/assignment/search/quiz`
+```json
+[
+  {
+    "id": "01J8Y4FVJ4X6KZ8MDQZ7Y74KJM",
+    "course": "01J8Y4FVJ3QHYJPGPN8KCNYZA8",
+    "name": "Quiz 1"
   }
 ]
 ```
